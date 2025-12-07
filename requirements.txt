@@ -1,0 +1,7 @@
+# Зависимости для проекта работы с PostgreSQL
+
+# Драйвер PostgreSQL для Python
+psycopg2-binary==2.9.9
+
+# Альтернатива (если psycopg2-binary не установится)
+# psycopg2==2.9.9
